@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vishnu RNS — Backend AI Engineer</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ─── Noise Overlay ─── -->
+    <div class="noise"></div>
+
+    <!-- ─── Cursor ─── -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- ─── Navigation ─── -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#hero" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>VR
+          <span class="logo-bracket">/&gt;</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="nav-cta">Hire Me</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ─── Hero ─── -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="grid-lines"></div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for opportunities
+        </div>
+        <h1 class="hero-title">
+          <span class="title-greeting">Hi, I'm</span>
+          <span class="title-name" id="typedName">Vishnu RNS</span>
+          <span class="title-role">
+            <span class="role-prefix">a </span>
+            <span class="role-text" id="roleText"></span>
+            <span class="cursor-blink">|</span>
+          </span>
+        </h1>
+        <p class="hero-description">
+          Backend AI Engineer with 6 years of experience building scalable applications
+          and intelligent automation systems — turning complex AI research into
+          production-grade products that cut costs and boost reliability.
+        </p>
+        <div class="hero-actions">
+          <a href="#experience" class="btn btn-primary">
+            <span>View My Work</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <span>Let's Talk</span>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number" data-count="6">0</span>
+            <span class="stat-suffix">+</span>
+            <span class="stat-label">Years Exp.</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="hero-taglines">
+            <span class="hero-tag-pill">AI Engineering Lead</span>
+            <span class="hero-tag-pill">Quality-First Engineering</span>
+            <span class="hero-tag-pill">Execution Excellence</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="code-window">
+          <div class="window-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="window-title">engineer.py</span>
+          </div>
+          <div class="window-body">
+            <pre class="code-block"><code><span class="kw">class</span> <span class="fn">Engineer</span>:
+  <span class="prop">name</span>    = <span class="str">"Vishnu RNS"</span>
+  <span class="prop">role</span>    = <span class="str">"Backend AI Engineer"</span>
+  <span class="prop">company</span> = <span class="str">"NetApp"</span>
+  <span class="prop">stack</span>   = [
+    <span class="str">"LangGraph"</span>, <span class="str">"RAG"</span>,
+    <span class="str">"Python"</span>, <span class="str">"FastAPI"</span>,
+    <span class="str">"Kubernetes"</span>, <span class="str">"AWS"</span>
+  ]
+
+  <span class="kw">def</span> <span class="fn">mission</span>(self):
+    <span class="kw">return</span> <span class="str">"Ship AI that works"
+           " in production 🤖🚀"</span></code></pre>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ─── About ─── -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 01 about</span>
+          <h2 class="section-title">Who I Am</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-image-wrapper">
+            <div class="about-image-frame">
+              <div class="avatar-placeholder">
+                <i class="fa-solid fa-user-astronaut"></i>
+              </div>
+              <div class="frame-border"></div>
+              <div class="frame-corner tl"></div>
+              <div class="frame-corner tr"></div>
+              <div class="frame-corner bl"></div>
+              <div class="frame-corner br"></div>
+            </div>
+            <div class="about-tech-badge badge-react">
+              <i class="fa-solid fa-robot"></i> AI Agents
+            </div>
+            <div class="about-tech-badge badge-node">
+              <i class="fa-brands fa-python"></i> Python
+            </div>
+          </div>
+          <div class="about-content">
+            <p class="about-lead">
+              I'm Vishnu RNS, a Backend AI Engineer with 6 years of experience building
+              scalable applications and intelligent automation systems at NetApp.
+            </p>
+            <p class="about-body">
+              I specialize in AI agents, RAG pipelines, and cloud infrastructure — leading
+              teams to deliver high-impact products that reduce operational costs and improve
+              system reliability. I transitioned from backend engineering to AI/ML domain
+              leadership, proving that the best systems are built by engineers who understand
+              both the data and the deployment.
+            </p>
+            <p class="about-body">
+              Outside of work, I stay sharp with the latest in distributed systems, LLM
+              research, and agentic AI frameworks. I hold an M.Tech in Embedded Systems
+              from VIT University.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight">
+                <i class="fa-solid fa-check-circle"></i>
+                <span>AI Agents &amp; RAG pipelines</span>
+              </div>
+              <div class="highlight">
+                <i class="fa-solid fa-check-circle"></i>
+                <span>Scalable microservices (25+ in prod)</span>
+              </div>
+              <div class="highlight">
+                <i class="fa-solid fa-check-circle"></i>
+                <span>Engineering team leadership (8 engineers)</span>
+              </div>
+              <div class="highlight">
+                <i class="fa-solid fa-check-circle"></i>
+                <span>99.9% availability, sub-3s latency</span>
+              </div>
+            </div>
+            <a href="#" class="btn btn-outline" download>
+              <i class="fa-solid fa-download"></i>
+              <span>Download Résumé</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Skills ─── -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 02 skills</span>
+          <h2 class="section-title">Tech Stack</h2>
+        </div>
+        <div class="skills-grid">
+
+          <div class="skill-category">
+            <h3 class="skill-cat-title">
+              <i class="fa-solid fa-robot"></i> GenAI &amp; AI Agents
+            </h3>
+            <div class="skill-tags">
+              <span class="skill-tag">LangGraph</span>
+              <span class="skill-tag">RAG Pipelines</span>
+              <span class="skill-tag">Milvus</span>
+              <span class="skill-tag">Vector Search</span>
+              <span class="skill-tag">Nemo Guardrails</span>
+              <span class="skill-tag">Agent Orchestration</span>
+              <span class="skill-tag">Intent Classification</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3 class="skill-cat-title">
+              <i class="fa-solid fa-server"></i> Backend Engineering
+            </h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">FastAPI</span>
+              <span class="skill-tag">Nuclio</span>
+              <span class="skill-tag">REST APIs</span>
+              <span class="skill-tag">Microservices</span>
+              <span class="skill-tag">MongoDB</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3 class="skill-cat-title">
+              <i class="fa-solid fa-cloud"></i> Cloud &amp; DevOps
+            </h3>
+            <div class="skill-tags">
+              <span class="skill-tag">AWS (ECS, ECR, S3)</span>
+              <span class="skill-tag">Kubernetes</span>
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">Jenkins</span>
+              <span class="skill-tag">CI/CD</span>
+              <span class="skill-tag">CloudFront</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3 class="skill-cat-title">
+              <i class="fa-solid fa-chart-bar"></i> Observability &amp; Security
+            </h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Dynatrace</span>
+              <span class="skill-tag">Splunk</span>
+              <span class="skill-tag">Phoenix</span>
+              <span class="skill-tag">BlackDuck</span>
+              <span class="skill-tag">Netsparker</span>
+              <span class="skill-tag">ServiceNow</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Projects ─── -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 03 projects</span>
+          <h2 class="section-title">Featured Work</h2>
+        </div>
+        <div class="projects-grid">
+
+          <article class="project-card featured">
+            <div class="project-header">
+              <div class="project-icon"><i class="fa-solid fa-brain"></i></div>
+              <div class="project-links">
+                <a href="https://github.com/vishnurns" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <span class="project-featured-tag">Featured @ NetApp</span>
+            <h3 class="project-title">Enterprise Agentic AI Platform</h3>
+            <p class="project-description">
+              Led end-to-end development of an autonomous agent framework with multi-tool
+              orchestration, intent-based classification, and production-grade guardrails —
+              scaling from POC to enterprise product. Integrated RAG pipelines with vector
+              retrieval that cut support case resolution from days to under 24 hours for
+              40% of cases. Achieved 82% system accuracy through feedback-driven improvement.
+            </p>
+            <div class="project-tech">
+              <span>LangGraph</span><span>RAG</span><span>Milvus</span>
+              <span>FastAPI</span><span>Nemo Guardrails</span><span>Python</span><span>Kubernetes</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <div class="project-links">
+                <a href="https://github.com/vishnurns" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <h3 class="project-title">Secure CI/CD Pipeline Suite</h3>
+            <p class="project-description">
+              Designed and implemented end-to-end CI/CD pipelines with integrated security
+              tooling — BlackDuck, Netsparker, and secret scanning — eliminating all critical
+              and high-severity vulnerabilities. Enabled bi-weekly release cadence with
+              near-zero defect releases via automated quality gates.
+            </p>
+            <div class="project-tech">
+              <span>Jenkins</span><span>Docker</span><span>BlackDuck</span>
+              <span>AWS ECS</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-icon"><i class="fa-solid fa-cubes"></i></div>
+              <div class="project-links">
+                <a href="https://github.com/vishnurns" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <h3 class="project-title">Production Microservices Platform</h3>
+            <p class="project-description">
+              Built and scaled 25+ production microservices handling 100+ concurrent user
+              requests with sub-3-second latency and 99.9% availability. Migrated legacy
+              services to a modern framework, improving maintainability across the platform.
+            </p>
+            <div class="project-tech">
+              <span>Python</span><span>Nuclio</span><span>MongoDB</span>
+              <span>AWS</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-icon"><i class="fa-solid fa-chart-line"></i></div>
+              <div class="project-links">
+                <a href="https://github.com/vishnurns" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <h3 class="project-title">Observability &amp; Alerting Infrastructure</h3>
+            <p class="project-description">
+              Implemented monitoring and alerting infrastructure using Dynatrace and Splunk,
+              reducing MTTD and MTTR significantly. Maintained near-zero application incidents
+              in production through proactive monitoring and operational excellence practices.
+            </p>
+            <div class="project-tech">
+              <span>Dynatrace</span><span>Splunk</span><span>Phoenix</span>
+              <span>ServiceNow</span>
+            </div>
+          </article>
+
+        </div>
+        <div class="projects-cta">
+          <a href="https://github.com/vishnurns" target="_blank" rel="noopener" class="btn btn-outline">
+            <i class="fa-brands fa-github"></i>
+            <span>View All on GitHub</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Experience ─── -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 04 experience</span>
+          <h2 class="section-title">Career Timeline</h2>
+        </div>
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-period">Aug 2023 — Present</span>
+                <span class="timeline-badge current">Current</span>
+              </div>
+              <h3 class="timeline-role">Software Engineer 3 — MTS 3</h3>
+              <span class="timeline-company">NetApp · AI Systems &amp; Agent Development</span>
+              <p class="timeline-desc">
+                Led enterprise Agentic AI initiatives from framework evaluation to
+                enterprise-ready product with autonomous agent frameworks, multi-tool
+                orchestration, and production-grade guardrails. Designed and deployed RAG
+                pipelines with vector retrieval, reducing case resolution time from days
+                to sub-24-hour turnaround for 40% of support cases. Achieved 82% system
+                accuracy through feedback-driven improvement. Led an 8-engineer team
+                through sprint planning, task decomposition, and dependency mapping.
+              </p>
+              <div class="timeline-tags">
+                <span>LangGraph</span><span>Milvus</span><span>RAG</span>
+                <span>FastAPI</span><span>Nemo Guardrails</span><span>Python</span>
+                <span>Dynatrace</span><span>Kubernetes</span><span>Docker</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-period">Aug 2020 — Aug 2023</span>
+              </div>
+              <h3 class="timeline-role">Software Engineer 2 — MTS 2</h3>
+              <span class="timeline-company">NetApp · Backend Engineering &amp; API Development</span>
+              <p class="timeline-desc">
+                Built and scaled 25+ production microservices handling 100+ concurrent
+                requests with sub-3-second latency and 99.9% availability. Designed
+                CI/CD pipelines with integrated security tooling, eliminating all
+                critical and high-severity vulnerabilities. Delivered production-ready
+                cloud deployments on AWS and maintained near-zero application incidents
+                through proactive monitoring and alerting infrastructure.
+              </p>
+              <div class="timeline-tags">
+                <span>Python</span><span>Nuclio</span><span>BlackDuck</span>
+                <span>AWS (ECS, ECR, S3)</span><span>Dynatrace</span>
+                <span>Splunk</span><span>MongoDB</span><span>Jenkins</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-period">2018 — 2020</span>
+              </div>
+              <h3 class="timeline-role">M.Tech — Embedded Systems</h3>
+              <span class="timeline-company">VIT University · Post-Graduate</span>
+              <p class="timeline-desc">
+                Advanced studies in embedded systems, hardware-software integration, and
+                low-level programming. Built a strong foundation in systems thinking,
+                resource-constrained computing, and real-time software design that continues
+                to inform architectural decisions today.
+              </p>
+              <div class="timeline-tags">
+                <span>Embedded C</span><span>RTOS</span><span>Systems Design</span>
+                <span>Hardware Integration</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Contact ─── -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 05 contact</span>
+          <h2 class="section-title">Let's Connect</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p class="contact-lead">
+              Have an interesting project, role, or just want to say hi?
+              My inbox is always open.
+            </p>
+            <div class="contact-links">
+              <a href="mailto:vishnurns.official@gmail.com" class="contact-link">
+                <div class="contact-link-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <span class="contact-link-label">Email</span>
+                  <span class="contact-link-value">vishnurns.official@gmail.com</span>
+                </div>
+              </a>
+              <a href="https://www.linkedin.com/in/vishnu-rns-a6a02316b/" target="_blank" class="contact-link">
+                <div class="contact-link-icon"><i class="fa-brands fa-linkedin"></i></div>
+                <div>
+                  <span class="contact-link-label">LinkedIn</span>
+                  <span class="contact-link-value">linkedin.com/in/vishnu-rns</span>
+                </div>
+              </a>
+              <a href="https://github.com/vishnurns" target="_blank" class="contact-link">
+                <div class="contact-link-icon"><i class="fa-brands fa-github"></i></div>
+                <div>
+                  <span class="contact-link-label">GitHub</span>
+                  <span class="contact-link-value">github.com/vishnurns</span>
+                </div>
+              </a>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project inquiry..." required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">
+              <span>Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Footer ─── -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span class="footer-logo">
+          <span class="logo-bracket">&lt;</span>VR<span class="logo-bracket">/&gt;</span>
+        </span>
+        <p class="footer-copy">
+          © 2026 Vishnu RNS — Designed & built with
+          <i class="fa-solid fa-heart"></i> and too much coffee.
+        </p>
+        <div class="footer-socials">
+          <a href="https://github.com/vishnurns" target="_blank" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/vishnu-rns-a6a02316b/" target="_blank" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a href="mailto:vishnurns.official@gmail.com" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
